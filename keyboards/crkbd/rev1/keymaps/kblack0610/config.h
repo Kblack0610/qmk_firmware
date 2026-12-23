@@ -13,8 +13,8 @@
 // Fast I2C — default for split is 100kHz, Pimoroni supports 400kHz
 #define F_SCL 400000UL
 
-// PIM447 tuning — scale 1 to disable quadratic driver scaling; linear scaling in keymap.c
-#define PIMORONI_TRACKBALL_SCALE 3
+// PIM447 tuning — scale 1 disables the driver's quadratic scaling; linear scaling happens in keymap.c
+#define PIMORONI_TRACKBALL_SCALE 5
 
 // Correct trackball orientation (sensor is mounted rotated)
 #define POINTING_DEVICE_ROTATION_90
